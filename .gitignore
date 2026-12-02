@@ -36,3 +36,10 @@ Thumbs.db
 # Logs
 *.log
 npm-debug.log*
+
+# Backup files
+*.backup
+*.backup.*
+
+# Mockup/prototype HTML files
+frontend/src/pages/OverviewPage_mockup*.html
