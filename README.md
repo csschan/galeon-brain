@@ -239,10 +239,3 @@ The crypto AI agent space has a trust problem. Thousands of agents claim alpha, 
 
 The future isn't one super-agent. It's a network of specialized agents that earn trust, fuse intelligence, and collectively outperform any single model.
 
----
-
-## Built For
-
-**MLH Solana Hackathon** — November 2026
-
-Tracks: **AI** + **DeFi**
